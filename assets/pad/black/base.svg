@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="2000" viewBox="0 0 2000 2000">
+  <defs>
+    <filter id="blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+    <pattern id="layers" width="2000" height="6" patternUnits="userSpaceOnUse">
+      <rect width="2000" height="3" fill="#fff" opacity="0.035"/>
+    </pattern>
+    <linearGradient id="capTop" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#45474d"/>
+      <stop offset="1" stop-color="#3a3c41"/>
+    </linearGradient>
+  </defs>
+  <rect x="200.61" y="200.61" width="1598.78" height="1598.78" rx="97.56" fill="#36383d"/>
+  <rect x="268.90000000000003" y="268.90000000000003" width="1462.2" height="1462.2" rx="63.41" fill="#2b2c30"/>
+  <rect x="200.61" y="200.61" width="1598.78" height="1598.78" rx="97.56" fill="url(#layers)"/>
+  <rect x="268.90000000000003" y="268.90000000000003" width="1462.2" height="1462.2" rx="63.41" fill="none" stroke="#000" stroke-opacity="0.18000000000000002" stroke-width="6"/>
+  <rect x="306.2" y="322.2" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="312.2" y="312.2" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="351.21999999999997" y="339.514" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="769.61" y="322.2" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="775.61" y="312.2" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="814.63" y="339.514" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="1233.02" y="322.2" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="1239.02" y="312.2" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="1278.04" y="339.514" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="306.2" y="785.61" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="312.2" y="775.61" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="351.21999999999997" y="802.924" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="769.61" y="785.61" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="775.61" y="775.61" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="814.63" y="802.924" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="1233.02" y="785.61" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="1239.02" y="775.61" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="1278.04" y="802.924" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="306.2" y="1249.02" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="312.2" y="1239.02" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="351.21999999999997" y="1266.334" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="769.61" y="1249.02" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="775.61" y="1239.02" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="814.63" y="1266.334" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+  <rect x="1233.02" y="1249.02" width="460.78" height="454.78" rx="63.41" fill="#000" opacity="0.225" filter="url(#blur)"/>
+  <rect x="1239.02" y="1239.02" width="448.78" height="448.78" rx="53.66" fill="#3a3c41"/>
+  <rect x="1278.04" y="1266.334" width="370.73999999999995" height="370.73999999999995" rx="39.02" fill="url(#capTop)"/>
+</svg>

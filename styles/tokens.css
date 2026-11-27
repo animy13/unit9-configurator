@@ -1,0 +1,91 @@
+@font-face {
+    font-family: "Onest";
+    src: url("../assets/fonts/onest-latin.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "Onest";
+    src: url("../assets/fonts/onest-cyrillic.woff2") format("woff2");
+    font-weight: 100 900;
+    font-display: swap;
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("../assets/fonts/jetbrains-mono-latin.woff2") format("woff2");
+    font-weight: 100 800;
+    font-display: swap;
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+    font-family: "JetBrains Mono";
+    src: url("../assets/fonts/jetbrains-mono-cyrillic.woff2") format("woff2");
+    font-weight: 100 800;
+    font-display: swap;
+    unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/*
+ * Cool neutral desk, one accent. Amber means exactly one thing: something is
+ * not saved yet (the change dots, the save button). Selection uses ink.
+ */
+:root {
+    color-scheme: light dark;
+
+    /* The theme button pins a scheme through the <meta> (src/ui/theme.js). */
+    &:has(> head > meta[name="color-scheme"][content="light"]) {
+        color-scheme: light;
+    }
+
+    &:has(> head > meta[name="color-scheme"][content="dark"]) {
+        color-scheme: dark;
+    }
+
+    --desk-light: #e2e4e7;
+    --desk-dark: #1e2024;
+    --panel-light: #f3f4f5;
+    --panel-dark: #262a2f;
+    --ink-light: #1c1e22;
+    --ink-dark: #eceef1;
+    --muted-light: #5d626a;
+    --muted-dark: #a0a6af;
+    --line-light: #c8ccd2;
+    --line-dark: #3a3f46;
+    --chip-light: #ffffff;
+    --chip-dark: #31353b;
+    --amber: #f2b51d;
+    --amber-ink: #231900;
+    --amber-text-light: #8a5c00;
+    --amber-text-dark: #f2c14e;
+    --live-light: #27804c;
+    --live-dark: #52c27f;
+    --alarm-light: #c23b2f;
+    --alarm-dark: #ff7a6b;
+
+    --desk: light-dark(var(--desk-light), var(--desk-dark));
+    --panel: light-dark(var(--panel-light), var(--panel-dark));
+    --ink: light-dark(var(--ink-light), var(--ink-dark));
+    --muted: light-dark(var(--muted-light), var(--muted-dark));
+    --line: light-dark(var(--line-light), var(--line-dark));
+    --chip: light-dark(var(--chip-light), var(--chip-dark));
+    --amber-text: light-dark(var(--amber-text-light), var(--amber-text-dark));
+    --live: light-dark(var(--live-light), var(--live-dark));
+    --alarm: light-dark(var(--alarm-light), var(--alarm-dark));
+
+    --font-ui: "Onest", system-ui, sans-serif;
+    --font-cap: "JetBrains Mono", ui-monospace, monospace;
+
+    /* 13 / 15 / 18 / 24 px */
+    --fs-s: 0.8125rem;
+    --fs-m: 0.9375rem;
+    --fs-l: 1.125rem;
+    --fs-xl: 1.5rem;
+
+    --r-s: 8px;
+    --r-m: 12px;
+    --panel-width: 400px;
+
+    accent-color: var(--amber);
+}

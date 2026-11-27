@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<script>
+/* The chosen theme before the first paint (src/ui/theme.js); none = follow the system. */
+try { document.querySelector('meta[name="color-scheme"]').content = localStorage.getItem("unit9.theme") || "light dark"; } catch {}
+</script>
+<title>UNIT9</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/layout.css">
+<link rel="stylesheet" href="styles/components.css">
+<script type="module" src="src/main.js"></script>
+</head>
+<body>
+<div id="app"></div>
+<p id="narrow"></p>
+</body>
+</html>
